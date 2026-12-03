@@ -58,8 +58,8 @@ CONFIG = {
         },
         {
             "kicker": "CLIMATE",
-            "headline": "November passes 2°C above pre-industrial",
-            "body": "November 2026 was the first month more than 2°C above "
+            "headline": "November passes 2\u00b0C above pre-industrial",
+            "body": "November 2026 was the first month more than 2\u00b0C above "
                     "pre-industrial temperatures.",
         },
         {
@@ -70,9 +70,9 @@ CONFIG = {
         },
     ],
     "ticker": (
-        "ALSO TODAY:  UN report says Israel committed war crimes in Lebanon  •  "
-        "Washington Post: Iran used Starlink in attacks on US forces  •  "
-        "Pantone names ‘Aqua Splash’ its 2027 Colour of the Year  •  "
+        "ALSO TODAY:  UN report says Israel committed war crimes in Lebanon  \u2022  "
+        "Washington Post: Iran used Starlink in attacks on US forces  \u2022  "
+        "Pantone names \u2018Aqua Splash\u2019 its 2027 Colour of the Year  \u2022  "
         "Bus crash in Myanmar kills at least 24"
     ),
 }
